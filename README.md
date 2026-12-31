@@ -39,7 +39,7 @@ forensic-ai-eval/
   * 整理评测数据集构建规范（真假 1:1 配比、5 类典型干扰、信噪比 $\ge 20\text{dB}$）、系统五大功能要求及准确度/鲁棒性/耗时计算公式。
 * **[似然比（LR）评估框架与统计校准核心笔记](./03-lessons-and-guides/lr-framework-and-calibration-notes.md)**
   * 梳理贝叶斯评估范式与主张层级，总结转置条件谬误等常见统计误区，以及系统校准的验证逻辑。
-**[ENFSI 法庭科学评估报告实操自查表（Audit & Practice Checklist）](./03-lessons-and-guides/enfsi-evaluative-reporting-checklist.md)**
+* **[ENFSI 法庭科学评估报告实操自查表（Audit & Practice Checklist）](./03-lessons-and-guides/enfsi-evaluative-reporting-checklist.md)**
   * 整合 ENFSI 评估报告指南（v3.0）四大核心原则（平衡性、逻辑性、稳健性、透明性）、预评估卷宗留痕要求、条件信息披露及定性支持度量表速查。
 ---
 
